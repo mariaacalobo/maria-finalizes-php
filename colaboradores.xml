@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Quem>
+
+<colaborador>
+
+<nome>Maria</nome>
+
+<idade>29</idade>
+
+<cargo>UX Designer</cargo>
+
+<hobbies>Cozinhar, ginásio, ouvir música</hobbies>
+
+</colaborador>
+
+<colaborador>
+
+<nome>Pedro</nome>
+
+<idade>30</idade>
+
+<cargo>AI Specialist</cargo>
+
+<hobbies>Gaming, correr, fazer pickles</hobbies>
+
+</colaborador>
+
+<colaborador>
+
+<nome>Kuzco</nome>
+
+<idade>8</idade>
+
+<cargo>Cão de apoio moral</cargo>
+
+<hobbies>Cheirar, comer, dormir</hobbies>
+
+</colaborador>
+
+<colaborador>
+
+<nome>Mico</nome>
+
+<idade>9</idade>
+
+<cargo>Gato de apoio moral</cargo>
+
+<hobbies>Cheirar, comer, dormir</hobbies>
+
+</colaborador>
+
+</Quem>
